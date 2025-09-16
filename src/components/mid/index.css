@@ -1,0 +1,37 @@
+.main-container{ 
+    
+    background-image:url(/src/assets/image/desk1.jpg);
+    width: 100%;
+    height:100vh;    
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.card{
+    height: 20%;
+   padding: 15px;
+   text-align: center;
+    border-radius: 25%;
+    color: rgb(219, 206, 26);
+    background-color: rgba(100, 148, 237, 0.575);
+}
+button{
+    border-radius: 25%;
+    background-color: rgb(125, 20, 167);
+    color: white;
+    padding: 10px;
+    border: none;
+}
+.card:hover{
+      color: white;
+      background-color: rgba(100, 148, 237, 0.842); ;
+
+}
+button:hover{
+    background-color: rgb(250, 156, 121);
+    color: crimson;
+}

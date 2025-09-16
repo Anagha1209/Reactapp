@@ -1,0 +1,32 @@
+.app-cont{
+  width: 100%;
+  height:100vh;
+  background-color: bisque;
+}
+
+header{
+  width: 100%;
+  height: 15%;
+ background-color:rgb(147, 212, 214) ;
+}
+
+
+footer{
+  width: 100%;
+  height: 35%;
+  background-color:rgb(147, 212, 214) ;
+}
+
+section{
+  width: 100%;
+  height: 100%;
+  background-color: rgb(148, 95, 197);
+
+}
+
+.mid{
+  width: 100%;
+  height: 100%;
+  background-color: rgb(21, 90, 58);
+}
+

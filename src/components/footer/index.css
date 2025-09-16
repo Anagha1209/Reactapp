@@ -1,0 +1,19 @@
+h1{
+   text-align: center;
+   font-size: 35px;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+}
+
+.div{
+display: flex;
+padding: 5px;
+}
+
+.l1{
+    width: 33.33%;
+    height: 100%;
+
+}
